@@ -165,3 +165,64 @@ html.kb-intro-on .kb-hero-tag span { --intro: 2600ms; }
 @media (max-width: 480px) {
     .nav-home, .nav-ig { display: none; }
 }
+
+/* ======================================================================
+   Site components (pricing, testimonials, legal pages, form, footer links).
+   Additions only: everything above stays as it is.
+   ====================================================================== */
+[hidden] { display: none !important; }
+.kb-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* footer links */
+.kb-foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1rem; margin: 0 auto .6rem; max-width: 640px; font-size: .82rem; }
+.kb-foot-links a { color: var(--paper-2); padding: .35rem .1rem; text-decoration: underline; text-decoration-color: rgba(242,240,236,.28); text-underline-offset: 4px; transition: text-decoration-color .2s; }
+.kb-foot-links a:hover { text-decoration-color: var(--rec); }
+.kb-foot-copy { font-size: .78rem; color: var(--text-muted); }
+
+/* "required" marker: the REC dot */
+.req { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--rec); margin-left: 6px; vertical-align: 2px; }
+
+/* price line on service cards */
+.svc-price { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .3rem 1rem; margin-top: 1rem; padding-top: .85rem; border-top: 1px solid rgba(242,240,236,.12); font-size: .85rem; }
+.svc-price .from { color: var(--paper-2); font-weight: 700; font-variant-numeric: tabular-nums; }
+.svc-price a { color: var(--paper-2); font-weight: 700; text-decoration: underline; text-decoration-color: var(--rec); text-decoration-thickness: 2px; text-underline-offset: 4px; padding: .2rem 0; }
+.svc-price a:hover { color: #fff; }
+
+/* testimonials */
+.kb-quotes { padding: 4.5rem 20px; border-top: 1px solid #222; }
+.kb-quotes h2 { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 2.5rem; }
+.kb-quote-list { max-width: 1100px; margin: 0 auto 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem 2rem; }
+.kb-quote blockquote { font-size: 1.12rem; line-height: 1.55; color: var(--paper-2); }
+.kb-quote figcaption { margin-top: .9rem; font-size: .85rem; color: var(--text-muted); }
+.kb-quote figcaption strong { color: var(--paper-2); font-weight: 700; }
+.kb-quotes .btn-row { justify-content: center; }
+
+/* legal pages (terms, privacy) */
+.kb-legal { max-width: 72ch; margin: 0 auto; padding: 3.5rem 20px 4.5rem; }
+.kb-legal h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .6rem; }
+.kb-legal .kb-updated { color: var(--text-muted); font-size: .85rem; margin-bottom: 2rem; }
+.kb-legal .kb-summary { border: 1px solid rgba(242,240,236,.16); border-radius: 12px; padding: 1.3rem 1.5rem; margin-bottom: 2.5rem; background: #121214; }
+.kb-legal .kb-summary p, .kb-legal .kb-summary li { color: var(--paper-2); }
+.kb-legal h2 { font-size: 1.35rem; margin: 2.6rem 0 .8rem; scroll-margin-top: 90px; }
+.kb-legal h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; color: var(--paper-2); }
+.kb-legal p, .kb-legal li { color: #c9c6c0; font-size: 1rem; line-height: 1.7; }
+.kb-legal p + p { margin-top: .8rem; }
+.kb-legal ul { padding-left: 1.2rem; margin: .5rem 0 .8rem; }
+.kb-legal li { margin-bottom: .35rem; }
+.kb-legal li::marker { color: var(--rec); }
+.kb-legal a { color: var(--paper-2); text-decoration: underline; text-decoration-color: var(--rec); text-underline-offset: 3px; }
+.kb-legal .kb-toc { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; font-size: .88rem; margin-bottom: 1rem; padding: 0; list-style: none; }
+.kb-legal .kb-toc li { margin: 0; }
+
+/* booking form additions */
+.kb-check { display: flex; gap: .75rem; align-items: flex-start; margin-bottom: 1rem; font-size: .9rem; line-height: 1.5; color: var(--text-main); text-transform: none; letter-spacing: 0; font-weight: 400; cursor: pointer; }
+.kb-check input { flex: none; width: 20px; height: 20px; margin-top: 2px; accent-color: var(--rec); cursor: pointer; }
+.kb-check a { color: var(--paper-2); text-decoration: underline; text-decoration-color: var(--rec); text-underline-offset: 3px; }
+.kb-check .optional { color: var(--text-muted); }
+.kb-form-note { font-size: .82rem; color: var(--text-muted); margin: -.8rem 0 1.6rem; text-align: center; }
+.kb-form-error { background: rgba(229,50,45,.12); border: 1px solid var(--rec); color: var(--paper-2); padding: 12px 14px; border-radius: 6px; font-size: .88rem; margin-top: 1rem; }
+.kb-form-error a { color: #fff; text-decoration: underline; }
+.btn-submit { background: var(--rec) !important; color: #fff !important; border-radius: 4px !important; }
+.btn-submit:hover { background: var(--rec-dark) !important; }
+.btn-submit[disabled] { opacity: .6; cursor: progress; }
+@media (max-width: 480px) { header .nav-link { font-size: .7rem; } }

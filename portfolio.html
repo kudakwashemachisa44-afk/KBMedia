@@ -4,11 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Okanagan Soccer & Sports Photography | KB Media</title>
-    <meta name="description" content="Portfolio of KB Media: soccer, baseball, portraits, events and real estate across the Okanagan, based in Vernon, BC.">
+    <meta name="description" content="Portfolio of KB Media: sports, portraits, real estate, cars, church events and weddings across the Okanagan, based in Vernon, BC.">
     <meta property="og:title" content="KB Media | Portfolio">
-    <meta property="og:description" content="Soccer, baseball, portraits, events and real estate across the Okanagan.">
-    <meta property="og:image" content="https://kbmediaca.com/images/imagesSports/Sports-10.jpg">
+    <meta property="og:description" content="Sports, portraits, real estate, cars, church events and weddings across the Okanagan.">
+    <meta property="og:image" content="https://kbmediaca.com/images/brand/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="KB Media logo with the tagline Real moments. Delivered fast.">
     <meta property="og:url" content="https://kbmediaca.com/portfolio.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://kbmediaca.com/portfolio.html">
     <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
@@ -79,6 +84,9 @@
             padding: 0.45rem 1rem; border-radius: 30px; cursor: pointer; font-weight: 600; font-size: 0.75rem; transition: all 0.25s ease;
         }
 
+        .kb-empty { grid-column: 1 / -1; text-align: center; padding: 4rem 1.5rem; border: 1px solid var(--border-color); border-radius: 12px; }
+        .kb-empty p { color: var(--text-muted); max-width: 46ch; margin: 0 auto 1.4rem; }
+        .kb-empty .kb-empty-title { font-family: 'Archivo Black', sans-serif; color: var(--paper-2); font-size: 1.4rem; margin-bottom: .6rem; }
         .filter-btn.active { color: #000; background: var(--accent-white); border-color: var(--accent-white); }
 
         .gallery-container { max-width: 1500px; margin: 0 auto; padding: 0 1rem 4rem; }
@@ -163,17 +171,17 @@
 
     <div class="portfolio-header">
         <h1>Portfolio</h1>
-        <p>Soccer and sports first, plus portraits, events and real estate from around the Okanagan.</p>
+        <p>Sports first, plus portraits, real estate, cars, church events and weddings from around the Okanagan.</p>
     </div>
 
     <section class="filters">
         <button class="filter-btn" data-cat="all" onclick="filterGallery('all')">All Work</button>
-        <button class="filter-btn" data-cat="sports" onclick="filterGallery('sports')">Soccer</button>
-        <button class="filter-btn" data-cat="baseball" onclick="filterGallery('baseball')">Baseball & Softball</button>
+        <button class="filter-btn" data-cat="sports" onclick="filterGallery('sports')">Sports</button>
         <button class="filter-btn" data-cat="portraits" onclick="filterGallery('portraits')">Portraits</button>
-        <button class="filter-btn" data-cat="church" onclick="filterGallery('church')">Events</button>
         <button class="filter-btn" data-cat="realestate" onclick="filterGallery('realestate')">Real Estate</button>
-        <button class="filter-btn" data-cat="cars" onclick="filterGallery('cars')">Automotive</button>
+        <button class="filter-btn" data-cat="cars" onclick="filterGallery('cars')">Cars</button>
+        <button class="filter-btn" data-cat="church" onclick="filterGallery('church')">Church & Events</button>
+        <button class="filter-btn" data-cat="weddings" onclick="filterGallery('weddings')">Weddings</button>
     </section>
 
     <section class="gallery-container">
@@ -183,13 +191,13 @@
     <section class="cta-band">
         <h2>Want photos like these of your team?</h2>
         <p>Matchdays, team photo days and on-site prints across Vernon, Kelowna and the Okanagan.</p>
-        <a href="bookings.html" class="btn-pill">Book a Session</a>
+        <a href="bookings.html" class="btn-pill solid">Book a Session</a>
     </section>
 
     <div class="lightbox" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo viewer">
         <button class="close-lightbox" onclick="closeLightbox()" aria-label="Close">&times;</button>
         <button class="lightbox-arrow arrow-prev" onclick="navigateLightbox(-1)" aria-label="Previous photo">&#10094;</button>
-        <img id="lightboxTarget" src="" alt="">
+        <img id="lightboxTarget" alt="">
         <button class="lightbox-arrow arrow-next" onclick="navigateLightbox(1)" aria-label="Next photo">&#10095;</button>
         <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
@@ -200,20 +208,32 @@
             <div class="kb-tag">Real moments. Delivered fast.</div>
             <div class="kb-sub">Photo · Video · Content · Vernon, BC</div>
         </div>
-       
-        &copy; 2026 KB Media. Photo • Video • Content. | Based in Vernon, BC • <a href="mailto:kbmedia.ca@gmail.com">kbmedia.ca@gmail.com</a> • <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener">Instagram</a>
+        <nav class="kb-foot-links" aria-label="Footer">
+            <a href="about.html#pricing">Pricing</a>
+            <a href="bookings.html">Book</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="mailto:kbmedia.ca@gmail.com">kbmedia.ca@gmail.com</a>
+            <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener">Instagram</a>
+            <!-- TODO Google Business Profile: put the profile URL in href, then remove hidden. -->
+            <a href="#" class="kb-gbp-link" target="_blank" rel="noopener" hidden>Google reviews</a>
+        </nav>
+        <p class="kb-foot-copy">&copy; 2026 KB Media · Vernon, BC</p>
     </footer>
 
     <script>
         // To add a photo: put the full-size file in the folder, then add its number to the list below.
-        // Each category shows in the order listed, best shots first.
+        // Each category shows in the order listed, best shots first. Sports has two lists (soccer, then baseball
+        // and softball) that are mixed together on screen.
         const categories = [
-            { key: 'sports',     tag: 'Soccer',      folder: 'imagesSports',     prefix: 'Sports',     nums: [9, 29, 10, 30, 21, 31, 7, 32, 33, 15, 14, 35, 36, 27, 37, 22, 38, 26, 39, 24, 40, 41, 3, 42, 17, 43, 4, 44, 45, 23, 46, 11, 47, 48, 28, 49, 25, 50, 51, 20, 52, 6, 53, 5, 54, 18, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86] },
-            { key: 'baseball',   tag: 'Baseball',    folder: 'imagesSports',     prefix: 'Sports',     nums: [87, 12, 88, 89, 1, 90, 91, 2, 92, 93, 94, 8, 95, 96, 97, 98, 99, 100, 101, 102] },
+            { key: 'sports',     tag: 'Sports',      folder: 'imagesSports',     prefix: 'Sports',     nums: [9, 29, 10, 30, 21, 31, 7, 32, 33, 15, 14, 35, 36, 27, 37, 22, 38, 26, 39, 24, 40, 41, 3, 42, 17, 43, 4, 44, 45, 23, 46, 11, 47, 48, 28, 49, 25, 50, 51, 20, 52, 6, 53, 5, 54, 18, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86] },
+            { key: 'sports',     tag: 'Sports',      folder: 'imagesSports',     prefix: 'Sports',     nums: [87, 12, 88, 89, 1, 90, 91, 2, 92, 93, 94, 8, 95, 96, 97, 98, 99, 100, 101, 102] },
             { key: 'portraits',  tag: 'Portraits',   folder: 'imagesPortraits',  prefix: 'Portrait',   nums: [10, 4, 13, 11, 2, 12, 15, 9, 16, 14, 5, 17, 18, 3, 19, 20, 7, 21, 22, 6, 8, 23, 1] },
-            { key: 'church',     tag: 'Events',      folder: 'imageChurch',      prefix: 'Church',     nums: [8, 7, 1, 9, 2, 3, 4, 5, 6] },
             { key: 'realestate', tag: 'Real Estate', folder: 'imagesRealestate', prefix: 'Realestate', nums: [6, 5, 2, 4, 9, 7, 10, 16, 18] },
-            { key: 'cars',       tag: 'Automotive',  folder: 'imageCars',        prefix: 'Car',        nums: [2, 3, 1, 4, 5] }
+            { key: 'cars',       tag: 'Cars',        folder: 'imageCars',        prefix: 'Car',        nums: [2, 3, 1, 4, 5] },
+            { key: 'church',     tag: 'Church & Events', folder: 'imageChurch',  prefix: 'Church',     nums: [8, 7, 1, 9, 2, 3, 4, 5, 6] },
+            // Weddings: add the full-size files to images/imagesWeddings (Wedding-1.jpg ...) and thumbs to images/thumbs/imagesWeddings, then list the numbers here.
+            { key: 'weddings',   tag: 'Weddings',    folder: 'imagesWeddings',   prefix: 'Wedding',    nums: [] }
         ];
 
         const byCategory = categories.map(c => c.nums.map(n => ({
@@ -239,6 +259,11 @@
 
             activeItemsList = (cat === 'all') ? portfolioData : portfolioData.filter(i => i.category === cat);
 
+            if (!activeItemsList.length) {
+                grid.innerHTML = '<div class="kb-empty"><p class="kb-empty-title">Wedding galleries are on the way.</p><p>Tell me about your day and I’ll send you a quote within 24 hours.</p><a href="bookings.html?service=Weddings" class="btn-pill">Ask about your date</a></div>';
+                return;
+            }
+
             activeItemsList.forEach((item, index) => {
                 const card = document.createElement('div');
                 card.className = `gallery-item`;
@@ -252,6 +277,7 @@
         }
 
         function filterGallery(category) {
+            if (category === 'baseball') category = 'sports'; // old links
             if (!categories.some(c => c.key === category)) category = 'all';
             document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.cat === category));
             renderGrid(category);

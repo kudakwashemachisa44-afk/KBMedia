@@ -6,8 +6,13 @@
     <title>KB Media | Book a Session</title>
     <meta name="description" content="Book KB Media for sports, team picture day, real estate, portrait or event photography in Vernon, Kelowna and the Okanagan.">
     <meta property="og:title" content="Book KB Media | Okanagan Sports Photography">
-    <meta property="og:image" content="https://kbmediaca.com/images/imagesSports/Sports-9.jpg">
+    <meta property="og:image" content="https://kbmediaca.com/images/brand/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="KB Media logo with the tagline Real moments. Delivered fast.">
     <meta property="og:url" content="https://kbmediaca.com/bookings.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://kbmediaca.com/bookings.html">
     <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
@@ -105,9 +110,9 @@
         /* SHORT NOTICE NOTICE BANNER */
         .notice-banner {
             display: none;
-            background: rgba(234, 179, 8, 0.12);
-            border: 1px solid rgba(234, 179, 8, 0.4);
-            color: #fef08a;
+            background: rgba(229, 50, 45, 0.1);
+            border: 1px solid rgba(229, 50, 45, 0.55);
+            color: #F2F0EC;
             padding: 12px 14px;
             border-radius: 6px;
             font-size: 0.82rem;
@@ -134,7 +139,8 @@
         .btn-submit:hover { background: #e0e0e0; }
 
         .success-screen { display: none; text-align: center; padding: 3rem 1rem; }
-        .success-icon { font-size: 3.5rem; color: #22c55e; margin-bottom: 1rem; }
+        .success-icon { width: 18px; height: 18px; border-radius: 50%; background: var(--rec); margin: 0 auto 1.4rem; box-shadow: 0 0 0 8px rgba(229,50,45,.18); }
+        .success-screen:focus { outline: none; }
         .success-screen h2 { font-size: 1.8rem; margin-bottom: 0.5rem; }
         .success-screen p { color: var(--text-muted); margin-bottom: 2rem; }
 
@@ -147,6 +153,10 @@
             .nav-ig { display: none; }
         }
         .optional { text-transform: none; letter-spacing: 0; font-weight: 400; }
+        .kb-form-note.kb-terms-note { margin: 0 0 .4rem; text-align: left; }
+        .kb-terms-note a { color: var(--paper-2); text-decoration: underline; text-decoration-color: var(--rec); text-underline-offset: 3px; }
+        .btn-pill { display: inline-block; border: 1px solid var(--paper-2); color: var(--paper-2); padding: 10px 26px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; }
+        .form-control::placeholder { color: #8a8a8a; }
 
         footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.8rem; }
     </style>
@@ -165,7 +175,7 @@
             <svg class="kb-logo" viewBox="0 0 581 200" role="img" aria-label="KB Media"><title>KB Media</title><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square"><path class="c c0" d="M18,56V18H56"/><path class="c c1" d="M144,18H182V56"/><path class="c c2" d="M182,144V182H144"/><path class="c c3" d="M56,182H18V144"/></g><path class="kb" fill="currentColor" d="M77.698 73.208H100.714L79.966 96.97999999999999L101.134 131.0H79.21L67.198 109.832L57.117999999999995 118.064V131.0H38.553999999999995V73.208H57.117999999999995V97.904ZM162.958 87.404Q162.958 98.072 153.298 100.844V101.18Q164.30200000000002 103.7 164.30200000000002 115.628Q164.30200000000002 120.164 162.07600000000002 123.65Q159.85000000000002 127.136 155.98600000000002 129.06799999999998Q152.122 131.0 147.502 131.0H108.526V73.208H146.998Q151.366 73.208 155.02 75.014Q158.674 76.82 160.816 80.096Q162.958 83.372 162.958 87.404ZM127.09 95.72H139.858Q141.70600000000002 95.72 142.924 94.418Q144.142 93.116 144.142 91.184V90.344Q144.142 88.496 142.882 87.19399999999999Q141.622 85.892 139.858 85.892H127.09ZM127.09 117.56H141.202Q143.05 117.56 144.268 116.25800000000001Q145.486 114.956 145.486 113.024V112.184Q145.486 110.252 144.268 108.94999999999999Q143.05 107.648 141.202 107.648H127.09Z"/><circle class="rec kb-rec" cx="152" cy="50" r="10" fill="#E5322D"/><path class="media kb-media" fill="currentColor" fill-opacity="0" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" d="M289.86 131.0V110.168Q289.86 106.304 290.154 102.23Q290.448 98.156 290.784 95.384Q291.12 92.612 291.204 91.856H290.868L280.2 131.0H265.668L254.916 91.94H254.58Q254.664 92.696 255.042 95.426Q255.42000000000002 98.156 255.756 102.23Q256.092 106.304 256.092 110.168V131.0H239.04V73.208H265.248L273.984 106.556H274.32L282.972 73.208H308.256V131.0ZM327.072 73.208H377.052V87.068H345.63599999999997V95.048H372.516V108.32H345.63599999999997V117.14H377.64V131.0H327.072ZM450.63599999999997 102.104Q450.63599999999997 131.0 420.31199999999995 131.0H395.28V73.208H420.31199999999995Q450.63599999999997 73.208 450.63599999999997 102.104ZM413.84399999999994 117.14H419.97599999999994Q431.652 117.14 431.652 104.624V99.584Q431.652 87.068 419.97599999999994 87.068H413.84399999999994ZM469.032 131.0V73.208H487.596V131.0ZM547.152 131.0 544.716 122.852H524.472L522.036 131.0H503.05199999999996L524.136 73.208H545.7239999999999L566.808 131.0ZM528.336 109.916H540.852L534.804 89.336H534.468Z"/></svg>
         </a>
         <nav>
-            <a href="index.html" class="nav-link">HOME</a>
+            <a href="index.html" class="nav-link nav-home">HOME</a>
             <a href="portfolio.html" class="nav-link">PORTFOLIO</a>
             <a href="about.html" class="nav-link">ABOUT</a>
             <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener" class="nav-link nav-ig">INSTAGRAM</a>
@@ -176,93 +186,130 @@
         <div class="booking-card">
             <form id="bookingForm" action="https://formspree.io/f/maeqeewd" method="POST" onsubmit="handleFormSubmit(event)">
                 <input type="hidden" name="_subject" value="New KB Media booking request">
+                <!-- Spam trap: people never see or fill this; the form service drops any submission where it has a value. -->
+                <div class="kb-sr" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input type="text" id="f-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
                 <div class="booking-header">
                     <h1>Book a Session</h1>
                     <p>Tell me about your game, team or event and I'll get back to you within 24 hours.</p>
                 </div>
+                <p class="kb-form-note">Fields marked <span class="req" aria-hidden="true"></span> are required.</p>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label>First Name</label>
-                        <input type="text" name="first_name" class="form-control" placeholder="John" required>
+                        <label for="f-first">First name<span class="req" aria-hidden="true"></span></label>
+                        <input type="text" id="f-first" name="first_name" class="form-control" placeholder="John" autocomplete="given-name" maxlength="80" required>
                     </div>
                     <div class="form-group">
-                        <label>Last Name</label>
-                        <input type="text" name="last_name" class="form-control" placeholder="Doe" required>
+                        <label for="f-last">Last name<span class="req" aria-hidden="true"></span></label>
+                        <input type="text" id="f-last" name="last_name" class="form-control" placeholder="Doe" autocomplete="family-name" maxlength="80" required>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label>Email Address</label>
-                        <input type="email" name="email" class="form-control" placeholder="name@example.com" required>
+                        <label for="f-email">Email address<span class="req" aria-hidden="true"></span></label>
+                        <input type="email" id="f-email" name="email" class="form-control" placeholder="name@example.com" autocomplete="email" maxlength="120" required>
                     </div>
                     <div class="form-group">
-                        <label>Phone Number <span class="optional">(optional)</span></label>
-                        <input type="tel" name="phone" class="form-control" placeholder="(250) 000-0000">
+                        <label for="f-phone">Phone number <span class="optional">(optional)</span></label>
+                        <input type="tel" id="f-phone" name="phone" class="form-control" placeholder="(250) 000-0000" autocomplete="tel" maxlength="30">
                     </div>
                 </div>
 
                 <div class="form-group">
-                    <label>Shoot Location / Address</label>
-                    <input type="text" name="location" class="form-control" placeholder="Street Address, City (e.g. Vernon, BC)" required>
+                    <label for="f-location">Shoot location / address<span class="req" aria-hidden="true"></span></label>
+                    <input type="text" id="f-location" name="location" class="form-control" placeholder="Field, venue or address, e.g. Marshall Field, Vernon" maxlength="200" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="f-service">Service<span class="req" aria-hidden="true"></span></label>
+                    <select id="f-service" name="service" class="form-control" required>
+                        <option value="Matchday Coverage">Sports: matchday coverage (soccer, baseball, softball)</option>
+                        <option value="Team Picture Day">Sports: team / club picture day</option>
+                        <option value="Tournament">Sports: tournament / multi-game event</option>
+                        <option value="Matchday + Print Booth">On-site print booth</option>
+                        <option value="Portraits / Headshots">Portraits</option>
+                        <option value="Real Estate">Real estate</option>
+                        <option value="Cars">Cars</option>
+                        <option value="Event / Church Coverage">Church &amp; events</option>
+                        <option value="Weddings">Weddings</option>
+                        <option value="Video">Video</option>
+                        <option value="Other">Something else</option>
+                    </select>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label>Service Required</label>
-                        <select name="service" class="form-control" required>
-                            <option value="Matchday Coverage">Matchday Coverage (soccer, baseball, softball)</option>
-                            <option value="Team Picture Day">Team / Club Picture Day</option>
-                            <option value="Matchday + Print Booth">Matchday + On-Site Prints</option>
-                            <option value="Tournament">Tournament / Multi-Game Event</option>
-                            <option value="Portraits / Headshots">Portraits & Athlete Portraits</option>
-                            <option value="Event / Church Coverage">Event & Church Media</option>
-                            <option value="Real Estate">Real Estate Media</option>
-                            <option value="Other">Other / Custom Request</option>
-                        </select>
+                        <label for="bookingDateInput">Date<span class="req" aria-hidden="true"></span></label>
+                        <input type="date" name="date" id="bookingDateInput" class="form-control" onclick="try{this.showPicker()}catch(e){}" onchange="checkNoticeDate(this)" required>
                     </div>
                     <div class="form-group">
-                        <label>Booking Date</label>
-                        <input type="date" name="date" id="bookingDateInput" class="form-control" onclick="this.showPicker()" onchange="checkNoticeDate(this)" required>
+                        <label for="f-time">Start time<span class="req" aria-hidden="true"></span></label>
+                        <input type="time" id="f-time" name="start_time" class="form-control" step="900" required>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label>Team / League <span class="optional">(optional)</span></label>
-                        <input type="text" name="team" class="form-control" placeholder="e.g. Bastion FC, Vernon Indoor">
-                    </div>
-                    <div class="form-group">
-                        <label>How did you hear about KB Media? <span class="optional">(optional)</span></label>
-                        <select name="referral" class="form-control">
+                        <label for="f-length">Session length<span class="req" aria-hidden="true"></span></label>
+                        <select id="f-length" name="session_length" class="form-control" required>
                             <option value="">Choose one</option>
-                            <option>Instagram</option>
-                            <option>Saw me at a game</option>
-                            <option>A friend or teammate</option>
-                            <option>Google</option>
-                            <option>Other</option>
+                            <option>Up to 1 hour</option>
+                            <option>About 2 hours</option>
+                            <option>About 3 hours</option>
+                            <option>Half day (about 4 hours)</option>
+                            <option>Full day</option>
+                            <option>Not sure yet</option>
                         </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="f-team">Team / league <span class="optional">(optional)</span></label>
+                        <input type="text" id="f-team" name="team" class="form-control" placeholder="e.g. Bastion FC, Vernon Indoor" maxlength="120">
                     </div>
                 </div>
 
-                <div class="notice-banner" id="shortNoticeBanner">
-                    <strong>⚠️ Short-Notice Request:</strong> Requests submitted within 7 days are subject to schedule availability. We will confirm whether our team is open for your requested time slot within 24 hours.
+                <div class="form-group">
+                    <label for="f-referral">How did you hear about me? <span class="optional">(optional)</span></label>
+                    <select id="f-referral" name="referral" class="form-control">
+                        <option value="">Choose one</option>
+                        <option>Instagram</option>
+                        <option>Saw me at a game</option>
+                        <option>A friend or teammate</option>
+                        <option>Google</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="notice-banner" id="shortNoticeBanner" role="status">
+                    <strong>Short notice:</strong> this date is less than 7 days away. I'll let you know within 24 hours whether I'm free.
                 </div>
 
                 <div class="form-group">
-                    <label>Short Description of What You Want Booked</label>
-                    <textarea name="description" class="form-control" rows="4" placeholder="Tell us about your event, match, or property details..." required></textarea>
+                    <label for="f-description">What would you like me to shoot?<span class="req" aria-hidden="true"></span></label>
+                    <textarea id="f-description" name="description" class="form-control" rows="4" placeholder="Tell me about the game, event or property, and anything I should know." maxlength="3000" required></textarea>
                 </div>
 
-                <button type="submit" class="btn-submit">Submit Booking Request</button>
+                <label class="kb-check" for="f-consent">
+                    <input type="checkbox" id="f-consent" name="privacy_consent" value="Agreed to privacy policy" required>
+                    <span>I've read the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and agree to KB Media using these details to reply to my request.<span class="req" aria-hidden="true"></span></span>
+                </label>
+
+                <label class="kb-check" for="f-marketing">
+                    <input type="checkbox" id="f-marketing" name="marketing_opt_in" value="Yes">
+                    <span>Email me now and then about open dates and mini-sessions. <span class="optional">(Optional. From KB Media, kbmedia.ca@gmail.com, Vernon, BC. Unsubscribe anytime by replying "unsubscribe".)</span></span>
+                </label>
+
+                <p class="kb-form-note kb-terms-note">Bookings are covered by my <a href="terms.html" target="_blank" rel="noopener">Terms</a>, including deposits, cancellations and weather.</p>
+
+                <button type="submit" class="btn-submit" id="submitBtn">Send booking request</button>
+                <div class="kb-form-error" id="formError" role="alert" hidden></div>
             </form>
 
-            <div class="success-screen" id="successScreen">
-                <div class="success-icon">✓</div>
-                <h2>Request Received!</h2>
-                <p>Thanks! KB Media will check availability and confirm your session by email or phone within 24 hours.</p>
-                <a href="index.html" class="btn-submit" style="display: inline-block; width: auto; padding: 10px 24px;">Return to Home</a>
+            <div class="success-screen" id="successScreen" tabindex="-1">
+                <div class="success-icon" aria-hidden="true"></div>
+                <h2>Request received</h2>
+                <p>Thanks! I'll check my calendar and confirm your session by email or phone within 24 hours.</p>
+                <a href="index.html" class="btn-pill solid">Back to home</a>
             </div>
         </div>
     </div>
@@ -273,56 +320,79 @@
             <div class="kb-tag">Real moments. Delivered fast.</div>
             <div class="kb-sub">Photo · Video · Content · Vernon, BC</div>
         </div>
-       
-        &copy; 2026 KB Media. Photo • Video • Content. | Based in Vernon, BC • <a href="mailto:kbmedia.ca@gmail.com" style="color:#fff;">kbmedia.ca@gmail.com</a>
+        <nav class="kb-foot-links" aria-label="Footer">
+            <a href="about.html#pricing">Pricing</a>
+            <a href="bookings.html">Book</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="mailto:kbmedia.ca@gmail.com">kbmedia.ca@gmail.com</a>
+            <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener">Instagram</a>
+            <!-- TODO Google Business Profile: put the profile URL in href, then remove hidden. -->
+            <a href="#" class="kb-gbp-link" target="_blank" rel="noopener" hidden>Google reviews</a>
+        </nav>
+        <p class="kb-foot-copy">&copy; 2026 KB Media · Vernon, BC</p>
     </footer>
 
     <script>
-        // Set minimum selectable date to today
+        // Earliest selectable date is today.
         const today = new Date();
         const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
         const dateInput = document.getElementById('bookingDateInput');
         dateInput.setAttribute('min', todayStr);
 
+        // "Get a quote" links pass ?service=... so the right service is already picked.
+        const wanted = new URLSearchParams(location.search).get('service');
+        if (wanted) {
+            const opt = [...document.getElementById('f-service').options].find(o => o.value === wanted);
+            if (opt) opt.selected = true;
+        }
+
         function checkNoticeDate(input) {
             if (!input.value) return;
-            
             const selectedDate = new Date(input.value + 'T00:00:00');
             const now = new Date();
             now.setHours(0, 0, 0, 0);
+            const diffDays = Math.ceil((selectedDate - now) / (1000 * 60 * 60 * 24));
+            document.getElementById('shortNoticeBanner').style.display = diffDays < 7 ? 'block' : 'none';
+        }
 
-            const diffTime = selectedDate - now;
-            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
-            const banner = document.getElementById('shortNoticeBanner');
-
-            if (diffDays < 7) {
-                banner.style.display = 'block';
-            } else {
-                banner.style.display = 'none';
-            }
+        function showError(msg) {
+            const box = document.getElementById('formError');
+            box.textContent = msg + ' ';
+            const a = document.createElement('a');
+            a.href = 'mailto:kbmedia.ca@gmail.com';
+            a.textContent = 'kbmedia.ca@gmail.com';
+            box.appendChild(a);
+            box.hidden = false;
         }
 
         async function handleFormSubmit(event) {
             event.preventDefault();
             const form = event.target;
-            const data = new FormData(form);
-            
+            const btn = document.getElementById('submitBtn');
+            document.getElementById('formError').hidden = true;
+            btn.disabled = true;
+            btn.textContent = 'Sending…';
+
             try {
                 const response = await fetch(form.action, {
                     method: form.method,
-                    body: data,
+                    body: new FormData(form),
                     headers: { 'Accept': 'application/json' }
                 });
-                
                 if (response.ok) {
                     form.style.display = 'none';
-                    document.getElementById('successScreen').style.display = 'block';
-                } else {
-                    alert("There was an issue sending your booking request. Please try again or email kbmedia.ca@gmail.com directly.");
+                    const done = document.getElementById('successScreen');
+                    done.style.display = 'block';
+                    done.focus();
+                    return;
                 }
+                showError('Your request didn’t go through. Please try again, or email me at');
             } catch (error) {
-                alert("Network error. Please try again or email kbmedia.ca@gmail.com directly.");
+                showError('It looks like you’re offline. Please try again, or email me at');
             }
+            btn.disabled = false;
+            btn.textContent = 'Send booking request';
         }
     </script>
     <script src="js/brand.js" defer></script>
