@@ -14,6 +14,7 @@
     <meta property="og:url" content="https://kbmediaca.com/portfolio.html">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="image" type="image/webp" href="images/thumbs/imagesSports/Sports-9.webp" fetchpriority="high">
     <link rel="canonical" href="https://kbmediaca.com/portfolio.html">
     <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
@@ -146,9 +147,8 @@
         footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.8rem; }
         footer a { color: var(--accent-white); }
     </style>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/archivo-black-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/brand.css">
     <script>(function(){var r=document.documentElement;try{if(sessionStorage.getItem('kbNav')){r.classList.add('kb-shut');sessionStorage.removeItem('kbNav')}}catch(e){}})();</script>
 </head>
@@ -264,17 +264,37 @@
                 return;
             }
 
-            activeItemsList.forEach((item, index) => {
-                const card = document.createElement('div');
-                card.className = `gallery-item`;
-                card.onclick = () => openLightbox(index);
-                card.innerHTML = `
-                    <img src="${item.thumb}" alt="${item.title}" loading="lazy" onerror="this.closest('.gallery-item').remove();">
-                    <div class="item-overlay"><span class="item-tag">${item.tag}</span></div>
-                `;
-                grid.appendChild(card);
-            });
+            // Build the first 24 cards now (more than a screenful) and the rest in small batches when the
+            // browser is idle, so the page can paint and respond sooner. Switching filters cancels pending batches.
+            const run = ++renderRun;
+            const items = activeItemsList;
+            const addCards = (from, to) => {
+                const frag = document.createDocumentFragment();
+                for (let index = from; index < Math.min(to, items.length); index++) {
+                    const item = items[index];
+                    const card = document.createElement('div');
+                    card.className = `gallery-item`;
+                    card.onclick = () => openLightbox(index);
+                    // The first row loads straight away (it is the first thing people see); the rest wait until scrolled to.
+                    const loading = index < 4 ? (index === 0 ? 'fetchpriority="high"' : '') : 'loading="lazy"';
+                    card.innerHTML = `
+                        <picture><source type="image/webp" srcset="${item.thumb.replace(/\.jpg$/, '.webp')}"><img src="${item.thumb}" alt="${item.title}" ${loading} decoding="async" onerror="this.closest('.gallery-item').remove();"></picture>
+                        <div class="item-overlay"><span class="item-tag">${item.tag}</span></div>
+                    `;
+                    frag.appendChild(card);
+                }
+                grid.appendChild(frag);
+            };
+            const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 50));
+            const more = (from) => {
+                if (run !== renderRun || from >= items.length) return;
+                addCards(from, from + 24);
+                idle(() => more(from + 24));
+            };
+            addCards(0, 24);
+            idle(() => more(24));
         }
+        let renderRun = 0;
 
         function filterGallery(category) {
             if (category === 'baseball') category = 'sports'; // old links

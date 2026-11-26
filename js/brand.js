@@ -69,7 +69,9 @@
         const img = slides[i].querySelector('img');
         if (!img.dataset.src) return;
         const dir = window.innerWidth <= 900 ? 'images/thumbs/' : 'images/';
-        img.src = dir + img.dataset.src;
+        const jpg = dir + img.dataset.src;
+        img.onerror = () => { img.onerror = null; img.src = jpg; };
+        img.src = jpg.replace(/\.jpg$/i, '.webp');
         delete img.dataset.src;
     }
     function setSlide(i) {
