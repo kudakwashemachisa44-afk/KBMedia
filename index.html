@@ -7,14 +7,19 @@
     <meta name="description" content="Sports, portrait and event photography across the Okanagan, based in Vernon, BC. Matchday action, team photos and on-site prints.">
     <meta property="og:title" content="KB Media | Okanagan Sports, Portrait & Event Photography">
     <meta property="og:description" content="Sports, portrait and event photography across the Okanagan, based in Vernon, BC.">
-    <meta property="og:image" content="https://kbmediaca.com/images/imagesSports/Sports-9.jpg">
+    <meta property="og:image" content="https://kbmediaca.com/images/brand/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="KB Media logo with the tagline Real moments. Delivered fast.">
     <meta property="og:url" content="https://kbmediaca.com/">
     <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://kbmediaca.com/">
-    <link rel="icon" href="logo.jpeg">
-    <link rel="apple-touch-icon" href="logo.jpeg">
-    <link rel="preload" as="image" href="images/thumbs/imagesSports/Sports-9.jpg" media="(max-width: 900px)">
-    <link rel="preload" as="image" href="images/imagesSports/Sports-9.jpg" media="(min-width: 901px)">
+    <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
+    <link rel="icon" href="images/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="preload" as="image" type="image/webp" href="images/thumbs/imagesSports/Sports-9.webp" media="(max-width: 900px)" fetchpriority="high">
+    <link rel="preload" as="image" type="image/webp" href="images/imagesSports/Sports-9.webp" media="(min-width: 901px)" fetchpriority="high">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -23,7 +28,7 @@
         "description": "Sports, portrait and event photography across the Okanagan, with on-site prints at matchdays and tournaments.",
         "url": "https://kbmediaca.com/",
         "image": "https://kbmediaca.com/images/imagesSports/Sports-9.jpg",
-        "logo": "https://kbmediaca.com/logo.jpeg",
+        "logo": "https://kbmediaca.com/images/brand/kb-media-avatar-1080.png",
         "email": "kbmedia.ca@gmail.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Vernon", "addressRegion": "BC", "addressCountry": "CA" },
         "areaServed": ["Vernon", "Kelowna", "Okanagan Valley"],
@@ -123,6 +128,11 @@
         }
         .tile-label span { display: block; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.5px; text-transform: none; color: #ccc; }
 
+        @media (min-width: 601px) { .preview-grid { grid-template-columns: repeat(3, 1fr); } .grid-tile { aspect-ratio: 1 / 1; } }
+        .kb-tile-open { background: #141416; display: grid; place-items: center; }
+        .kb-tile-open::after { opacity: 1; inset: 14px; --c: rgba(242,240,236,.45); }
+        .kb-tile-open-copy { color: var(--paper-2); font-size: .9rem; text-align: center; padding: 0 1rem 3rem; }
+
         .feature-card-section { max-width: 1100px; margin: 0 auto 4rem; padding: 0 20px; }
         .feature-box {
             background: var(--card-dark); border: 1px solid var(--border-color);
@@ -178,13 +188,23 @@
         footer { text-align: center; padding: 2rem 1rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; color: var(--text-muted); }
         footer a { color: var(--accent-white); }
     </style>
+    <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/archivo-black-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/brand.css">
+    <script>(function(){var r=document.documentElement;try{if(sessionStorage.getItem('kbNav')){r.classList.add('kb-shut');sessionStorage.removeItem('kbNav')}if(!sessionStorage.getItem('kbIntro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('kb-intro-on')}}catch(e){}})();</script>
 </head>
 <body>
+    <div class="kb-curtain top"></div><div class="kb-curtain bot"></div>
+    <div class="kb-intro">
+        <svg class="kb-intro-logo" viewBox="0 0 581 200" aria-hidden="true" focusable="false"><title>KB Media</title><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square"><path class="c c0" d="M18,56V18H56"/><path class="c c1" d="M144,18H182V56"/><path class="c c2" d="M182,144V182H144"/><path class="c c3" d="M56,182H18V144"/></g><path class="kb" fill="currentColor" d="M77.698 73.208H100.714L79.966 96.97999999999999L101.134 131.0H79.21L67.198 109.832L57.117999999999995 118.064V131.0H38.553999999999995V73.208H57.117999999999995V97.904ZM162.958 87.404Q162.958 98.072 153.298 100.844V101.18Q164.30200000000002 103.7 164.30200000000002 115.628Q164.30200000000002 120.164 162.07600000000002 123.65Q159.85000000000002 127.136 155.98600000000002 129.06799999999998Q152.122 131.0 147.502 131.0H108.526V73.208H146.998Q151.366 73.208 155.02 75.014Q158.674 76.82 160.816 80.096Q162.958 83.372 162.958 87.404ZM127.09 95.72H139.858Q141.70600000000002 95.72 142.924 94.418Q144.142 93.116 144.142 91.184V90.344Q144.142 88.496 142.882 87.19399999999999Q141.622 85.892 139.858 85.892H127.09ZM127.09 117.56H141.202Q143.05 117.56 144.268 116.25800000000001Q145.486 114.956 145.486 113.024V112.184Q145.486 110.252 144.268 108.94999999999999Q143.05 107.648 141.202 107.648H127.09Z"/><circle class="rec kb-rec" cx="152" cy="50" r="10" fill="#E5322D"/><path class="media kb-media" pathLength="1" fill="currentColor" fill-opacity="0" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" d="M289.86 131.0V110.168Q289.86 106.304 290.154 102.23Q290.448 98.156 290.784 95.384Q291.12 92.612 291.204 91.856H290.868L280.2 131.0H265.668L254.916 91.94H254.58Q254.664 92.696 255.042 95.426Q255.42000000000002 98.156 255.756 102.23Q256.092 106.304 256.092 110.168V131.0H239.04V73.208H265.248L273.984 106.556H274.32L282.972 73.208H308.256V131.0ZM327.072 73.208H377.052V87.068H345.63599999999997V95.048H372.516V108.32H345.63599999999997V117.14H377.64V131.0H327.072ZM450.63599999999997 102.104Q450.63599999999997 131.0 420.31199999999995 131.0H395.28V73.208H420.31199999999995Q450.63599999999997 73.208 450.63599999999997 102.104ZM413.84399999999994 117.14H419.97599999999994Q431.652 117.14 431.652 104.624V99.584Q431.652 87.068 419.97599999999994 87.068H413.84399999999994ZM469.032 131.0V73.208H487.596V131.0ZM547.152 131.0 544.716 122.852H524.472L522.036 131.0H503.05199999999996L524.136 73.208H545.7239999999999L566.808 131.0ZM528.336 109.916H540.852L534.804 89.336H534.468Z"/></svg>
+        <div class="flash" aria-hidden="true"></div>
+        <button class="skip" type="button" aria-label="Skip intro">Skip</button>
+    </div>
+
 
     <header>
-        <a href="index.html" class="brand-wrapper">
-            <img src="logo.jpeg" alt="KB Media Logo" class="brand-logo-img">
-            <div class="logo-text-fused"><span class="fused-mark">KB</span> MEDIA</div>
+        <a href="index.html" class="brand-wrapper" aria-label="KB Media home">
+            <svg class="kb-logo" viewBox="0 0 581 200" role="img" aria-label="KB Media"><title>KB Media</title><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square"><path class="c c0" d="M18,56V18H56"/><path class="c c1" d="M144,18H182V56"/><path class="c c2" d="M182,144V182H144"/><path class="c c3" d="M56,182H18V144"/></g><path class="kb" fill="currentColor" d="M77.698 73.208H100.714L79.966 96.97999999999999L101.134 131.0H79.21L67.198 109.832L57.117999999999995 118.064V131.0H38.553999999999995V73.208H57.117999999999995V97.904ZM162.958 87.404Q162.958 98.072 153.298 100.844V101.18Q164.30200000000002 103.7 164.30200000000002 115.628Q164.30200000000002 120.164 162.07600000000002 123.65Q159.85000000000002 127.136 155.98600000000002 129.06799999999998Q152.122 131.0 147.502 131.0H108.526V73.208H146.998Q151.366 73.208 155.02 75.014Q158.674 76.82 160.816 80.096Q162.958 83.372 162.958 87.404ZM127.09 95.72H139.858Q141.70600000000002 95.72 142.924 94.418Q144.142 93.116 144.142 91.184V90.344Q144.142 88.496 142.882 87.19399999999999Q141.622 85.892 139.858 85.892H127.09ZM127.09 117.56H141.202Q143.05 117.56 144.268 116.25800000000001Q145.486 114.956 145.486 113.024V112.184Q145.486 110.252 144.268 108.94999999999999Q143.05 107.648 141.202 107.648H127.09Z"/><circle class="rec kb-rec" cx="152" cy="50" r="10" fill="#E5322D"/><path class="media kb-media" fill="currentColor" fill-opacity="0" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" d="M289.86 131.0V110.168Q289.86 106.304 290.154 102.23Q290.448 98.156 290.784 95.384Q291.12 92.612 291.204 91.856H290.868L280.2 131.0H265.668L254.916 91.94H254.58Q254.664 92.696 255.042 95.426Q255.42000000000002 98.156 255.756 102.23Q256.092 106.304 256.092 110.168V131.0H239.04V73.208H265.248L273.984 106.556H274.32L282.972 73.208H308.256V131.0ZM327.072 73.208H377.052V87.068H345.63599999999997V95.048H372.516V108.32H345.63599999999997V117.14H377.64V131.0H327.072ZM450.63599999999997 102.104Q450.63599999999997 131.0 420.31199999999995 131.0H395.28V73.208H420.31199999999995Q450.63599999999997 73.208 450.63599999999997 102.104ZM413.84399999999994 117.14H419.97599999999994Q431.652 117.14 431.652 104.624V99.584Q431.652 87.068 419.97599999999994 87.068H413.84399999999994ZM469.032 131.0V73.208H487.596V131.0ZM547.152 131.0 544.716 122.852H524.472L522.036 131.0H503.05199999999996L524.136 73.208H545.7239999999999L566.808 131.0ZM528.336 109.916H540.852L534.804 89.336H534.468Z"/></svg>
         </a>
 
         <nav>
@@ -194,19 +214,19 @@
             <div class="nav-item">
                 <a href="portfolio.html" class="nav-link">PORTFOLIO</a>
                 <div class="dropdown">
-                    <a href="portfolio.html?cat=sports">Soccer</a>
-                    <a href="portfolio.html?cat=baseball">Baseball & Softball</a>
+                    <a href="portfolio.html?cat=sports">Sports</a>
                     <a href="portfolio.html?cat=portraits">Portraits</a>
-                    <a href="portfolio.html?cat=church">Events</a>
                     <a href="portfolio.html?cat=realestate">Real Estate</a>
-                    <a href="portfolio.html?cat=cars">Automotive</a>
+                    <a href="portfolio.html?cat=cars">Cars</a>
+                    <a href="portfolio.html?cat=church">Church & Events</a>
+                    <a href="portfolio.html?cat=weddings">Weddings</a>
                 </div>
             </div>
             <div class="nav-item">
                 <a href="about.html" class="nav-link">ABOUT</a>
                 <div class="dropdown">
                     <a href="about.html">About KB Media</a>
-                    <a href="about.html#services">Services</a>
+                    <a href="about.html#services">Services & Pricing</a>
                     <a href="index.html#print-booth">On-Site Print Booth</a>
                     <a href="about.html#contact">Contact</a>
                 </div>
@@ -217,20 +237,35 @@
         </nav>
     </header>
 
-    <!-- Hero: phones get the 900px thumbs, and slides after the first load only when they're next up. -->
-    <section class="hero-slideshow">
-        <div class="slide active"><img src="images/imagesSports/Sports-9.jpg" srcset="images/thumbs/imagesSports/Sports-9.jpg 900w, images/imagesSports/Sports-9.jpg 2000w" sizes="100vw" alt="Soccer player in a pink kit striking the ball" fetchpriority="high"></div>
-        <div class="slide"><img data-src="imagesSports/Sports-42.jpg" alt="Three soccer players racing for the ball"></div>
-        <div class="slide"><img data-src="imagesSports/Sports-30.jpg" alt="Two soccer players chasing the ball"></div>
-        <div class="slide"><img data-src="imagesSports/Sports-48.jpg" alt="Soccer field at sunset under a pink sky"></div>
-        <div class="slide"><img data-src="imagesPortraits/Portrait-16.jpg" alt="Autumn portrait at a pumpkin stand"></div>
-        <div class="slide"><img data-src="imageChurch/Church-7.jpg" alt="Worship night on stage under purple lights"></div>
+    <!-- Hero: works like a camera viewfinder. Phones get the 900px thumbs; later slides load just before they show. -->
+    <section class="hero-slideshow kb-hero" id="hero" aria-label="Featured photos">
+        <div class="slide active" data-af="50,46" data-exp="ISO 400 · 1/2000 · f/2.8"><picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-9.webp 900w, images/imagesSports/Sports-9.webp 2000w" sizes="100vw"><img src="images/imagesSports/Sports-9.jpg" srcset="images/thumbs/imagesSports/Sports-9.jpg 900w, images/imagesSports/Sports-9.jpg 2000w" sizes="100vw" alt="Soccer player in a pink kit striking the ball" fetchpriority="high" decoding="async"></picture></div>
+        <div class="slide" data-af="60,56" data-exp="ISO 500 · 1/1600 · f/2.8"><img data-src="imagesSports/Sports-42.jpg" alt="Three soccer players racing for the ball"></div>
+        <div class="slide" data-af="55,48" data-exp="ISO 200 · 1/2000 · f/3.2"><img data-src="imagesSports/Sports-30.jpg" alt="Two soccer players chasing the ball"></div>
+        <div class="slide" data-af="47,62" data-exp="ISO 800 · 1/500 · f/2.8"><img data-src="imagesSports/Sports-48.jpg" alt="Soccer field at sunset under a pink sky"></div>
+        <div class="slide" data-af="56,34" data-exp="ISO 320 · 1/400 · f/1.8"><img data-src="imagesPortraits/Portrait-16.jpg" alt="Autumn portrait at a pumpkin stand" style="object-position:50% 25%"></div>
+        <div class="slide" data-af="40,50" data-exp="ISO 3200 · 1/250 · f/1.8"><img data-src="imageChurch/Church-7.jpg" alt="Worship night on stage under purple lights"></div>
+        <div class="kb-shade"></div>
+        <div class="kb-af" aria-hidden="true"></div>
+        <div class="kb-hud" aria-hidden="true">
+            <span class="cn tl"></span><span class="cn tr"></span><span class="cn br"></span><span class="cn bl"></span>
+            <span class="tc"><i></i>REC <b>00:00:00</b></span><span class="ex"><b></b></span>
+        </div>
+        <div class="kb-hero-copy">
+            <p class="kb-hero-tag"><span style="--d:0">Real moments.</span> <span style="--d:1"><em class="kb-outline">Delivered</em></span> <span style="--d:2">fast.</span></p>
+            <p class="kb-hero-sub">Sports, portrait &amp; event photography across the Okanagan.</p>
+            <div class="btn-row">
+                <a href="/bookings" class="btn-pill solid">Book a Session</a>
+                <a href="portfolio.html" class="btn-pill">View Portfolio</a>
+            </div>
+        </div>
         <div class="slide-dots" id="slideDots"></div>
+        <div class="kb-iris" aria-hidden="true"></div>
     </section>
 
     <section class="intro-section" id="about">
         <h1>Okanagan Sports, Portrait & Event Photography</h1>
-        <p>Based in Vernon, BC, KB Media shoots soccer and baseball matchdays, team photos, portraits and events across the Okanagan, and prints your best shots right on the spot. Real estate sessions are available too.</p>
+        <p>I'm based in Vernon, BC and shoot sports, portraits, real estate, cars, church events and weddings across the Okanagan, with photo and video. At matchdays and tournaments I print your best shots right on the spot.</p>
         <div class="btn-row">
             <a href="/bookings" class="btn-pill solid">Book a Session</a>
             <a href="portfolio.html" class="btn-pill">View Portfolio</a>
@@ -241,20 +276,29 @@
         <p class="section-label">What I Shoot</p>
         <div class="preview-grid">
             <a class="grid-tile" href="portfolio.html?cat=sports">
-                <img src="images/thumbs/imagesSports/Sports-30.jpg" alt="Two soccer players chasing the ball" loading="lazy">
-                <div class="tile-label">Sports<span>Matchdays, tournaments, team photos</span></div>
+                <picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-30.webp"><img src="images/thumbs/imagesSports/Sports-30.jpg" alt="Two soccer players chasing the ball" loading="lazy" decoding="async"></picture>
+                <div class="tile-label">Sports<span>Soccer, baseball, softball, team photos</span></div>
             </a>
             <a class="grid-tile" href="portfolio.html?cat=portraits">
-                <img src="images/thumbs/imagesPortraits/Portrait-10.jpg" alt="Autumn portrait in a yellow jacket" loading="lazy">
+                <picture><source type="image/webp" srcset="images/thumbs/imagesPortraits/Portrait-10.webp"><img src="images/thumbs/imagesPortraits/Portrait-10.jpg" alt="Autumn portrait in a yellow jacket" loading="lazy" decoding="async"></picture>
                 <div class="tile-label">Portraits<span>Individuals, athletes, lifestyle</span></div>
             </a>
-            <a class="grid-tile" href="portfolio.html?cat=church">
-                <img src="images/thumbs/imageChurch/Church-8.jpg" alt="Speaker on stage at a church event" loading="lazy">
-                <div class="tile-label">Events<span>Church, community, celebrations</span></div>
-            </a>
             <a class="grid-tile" href="portfolio.html?cat=realestate">
-                <img src="images/thumbs/imagesRealestate/Realestate-5.jpg" alt="Interior of an Okanagan home" loading="lazy">
+                <picture><source type="image/webp" srcset="images/thumbs/imagesRealestate/Realestate-5.webp"><img src="images/thumbs/imagesRealestate/Realestate-5.jpg" alt="Interior of an Okanagan home" loading="lazy" decoding="async"></picture>
                 <div class="tile-label">Real Estate<span>Listings and interiors</span></div>
+            </a>
+            <a class="grid-tile" href="portfolio.html?cat=cars">
+                <picture><source type="image/webp" srcset="images/thumbs/imageCars/Car-2.webp"><img src="images/thumbs/imageCars/Car-2.jpg" alt="Car photographed for an automotive shoot" loading="lazy" decoding="async"></picture>
+                <div class="tile-label">Cars<span>Owners, builds, dealerships</span></div>
+            </a>
+            <a class="grid-tile" href="portfolio.html?cat=church">
+                <picture><source type="image/webp" srcset="images/thumbs/imageChurch/Church-8.webp"><img src="images/thumbs/imageChurch/Church-8.jpg" alt="Speaker on stage at a church event" loading="lazy" decoding="async"></picture>
+                <div class="tile-label">Church & Events<span>Services, community nights, celebrations</span></div>
+            </a>
+            <!-- Weddings has no photos yet. When images/imagesWeddings has some, swap this for a photo tile like the others. -->
+            <a class="grid-tile kb-tile-open" href="/bookings?service=Weddings">
+                <span class="kb-tile-open-copy">Ask me about your date</span>
+                <div class="tile-label">Weddings<span>Ceremony, portraits, reception</span></div>
             </a>
         </div>
     </section>
@@ -266,7 +310,26 @@
                 <p>I don't just capture the moment, I print it on-site. Players, families and guests take home a high-quality print before they leave the field, straight from my portable print setup at tournaments, matchdays and local events.</p>
                 <a href="/bookings" class="btn-pill">Reserve Print Booth</a>
             </div>
-            <div class="feature-img"><img src="images/thumbs/imagesSports/Sports-35.jpg" alt="Player holding a tournament trophy" loading="lazy"></div>
+            <div class="feature-img"><picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-35.webp"><img src="images/thumbs/imagesSports/Sports-35.jpg" alt="Player holding a tournament trophy" loading="lazy" decoding="async"></picture></div>
+        </div>
+    </section>
+
+    <!-- TODO testimonials: this section replaces the "Why teams book" blurbs below once there are real client quotes.
+         1. Copy one <figure class="kb-quote"> per quote (real words, real name, team or role, with the client's OK).
+         2. Remove the hidden attribute from <section id="testimonials">.
+         3. Delete the <div class="why-grid"> block in the section below.
+         Never put made-up quotes here. -->
+    <section class="kb-quotes" id="testimonials" aria-labelledby="quotes-title" hidden>
+        <h2 id="quotes-title">What teams say</h2>
+        <div class="kb-quote-list">
+            <figure class="kb-quote">
+                <blockquote><p>CLIENT QUOTE</p></blockquote>
+                <figcaption><strong>CLIENT NAME</strong>, TEAM OR ROLE</figcaption>
+            </figure>
+        </div>
+        <div class="btn-row">
+            <!-- TODO Google Business Profile: put the profile URL in href, then remove hidden. -->
+            <a href="#" class="btn-pill kb-gbp-link" target="_blank" rel="noopener" hidden>Read my Google reviews</a>
         </div>
     </section>
 
@@ -282,15 +345,19 @@
             Email <a href="mailto:kbmedia.ca@gmail.com" style="color:#fff;">kbmedia.ca@gmail.com</a> or DM <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener" style="color:#fff;">@kbmedia.ca</a>.<br>
             Based in Vernon, BC. Shooting across Kelowna and the Okanagan Valley.
         </p>
-        <a href="/bookings" class="btn-pill solid">Book a Session</a>
+        <div class="btn-row">
+            <a href="/bookings" class="btn-pill solid">Book a Session</a>
+            <!-- TODO team gallery: put the client gallery URL in href, then remove hidden. -->
+            <a href="#" class="btn-pill kb-gallery-link" target="_blank" rel="noopener" hidden>Find your team's gallery</a>
+        </div>
     </section>
 
     <section class="insta-section">
         <div class="insta-grid">
-            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><img src="images/thumbs/imagesSports/Sports-37.jpg" alt="Soccer player in a yellow kit at dusk" loading="lazy"></a>
-            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><img src="images/thumbs/imagesSports/Sports-31.jpg" alt="Soccer player crouching in a yellow and black kit" loading="lazy"></a>
-            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><img src="images/thumbs/imagesSports/Sports-87.jpg" alt="Softball batter in a kilt at the plate" loading="lazy"></a>
-            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><img src="images/thumbs/imagesSports/Sports-22.jpg" alt="Two soccer players battling for the ball" loading="lazy"></a>
+            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-37.webp"><img src="images/thumbs/imagesSports/Sports-37.jpg" alt="Soccer player in a yellow kit at dusk" loading="lazy" decoding="async"></picture></a>
+            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-31.webp"><img src="images/thumbs/imagesSports/Sports-31.jpg" alt="Soccer player crouching in a yellow and black kit" loading="lazy" decoding="async"></picture></a>
+            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-87.webp"><img src="images/thumbs/imagesSports/Sports-87.jpg" alt="Softball batter in a kilt at the plate" loading="lazy" decoding="async"></picture></a>
+            <a class="insta-tile" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-22.webp"><img src="images/thumbs/imagesSports/Sports-22.jpg" alt="Two soccer players battling for the ball" loading="lazy" decoding="async"></picture></a>
         </div>
 
         <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener" class="insta-overlay-card">
@@ -300,40 +367,24 @@
     </section>
 
     <footer>
-        &copy; 2026 KB Media. Photo • Video • Content. | Based in Vernon, BC • <a href="mailto:kbmedia.ca@gmail.com">kbmedia.ca@gmail.com</a> • <a href="https://www.instagram.com/kbmedia.ca/" target="_blank">Instagram</a>
+        <div class="kb-foot">
+            <img src="images/brand/kb-media-stacked-solid-on-dark.svg" alt="KB Media" width="120" height="64">
+            <div class="kb-tag">Real moments. Delivered fast.</div>
+            <div class="kb-sub">Photo · Video · Content · Vernon, BC</div>
+        </div>
+        <nav class="kb-foot-links" aria-label="Footer">
+            <a href="about.html#pricing">Pricing</a>
+            <a href="/bookings">Book</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="mailto:kbmedia.ca@gmail.com">kbmedia.ca@gmail.com</a>
+            <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener">Instagram</a>
+            <!-- TODO Google Business Profile: put the profile URL in href, then remove hidden. -->
+            <a href="#" class="kb-gbp-link" target="_blank" rel="noopener" hidden>Google reviews</a>
+        </nav>
+        <p class="kb-foot-copy">&copy; 2026 KB Media · Vernon, BC</p>
     </footer>
 
-    <script>
-        const slides = document.querySelectorAll('.slide');
-        const dotsBox = document.getElementById('slideDots');
-        const dots = [...slides].map((_, i) => {
-            const d = document.createElement('span');
-            if (i === 0) d.className = 'active';
-            dotsBox.appendChild(d);
-            return d;
-        });
-        let currentSlide = 0;
-
-        // Small screens get the 900px thumbnail, big screens the full-size photo.
-        function loadSlide(i) {
-            const img = slides[i].querySelector('img');
-            if (!img.dataset.src) return;
-            const dir = window.innerWidth <= 900 ? 'images/thumbs/' : 'images/';
-            img.src = dir + img.dataset.src;
-            delete img.dataset.src;
-        }
-
-        function cycleSlides() {
-            slides[currentSlide].classList.remove('active');
-            dots[currentSlide].classList.remove('active');
-            currentSlide = (currentSlide + 1) % slides.length;
-            slides[currentSlide].classList.add('active');
-            dots[currentSlide].classList.add('active');
-            loadSlide((currentSlide + 1) % slides.length);
-        }
-
-        window.addEventListener('load', () => loadSlide(1));
-        setInterval(cycleSlides, 4000);
-    </script>
+    <script src="js/brand.js" defer></script>
 </body>
 </html>

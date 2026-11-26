@@ -6,11 +6,18 @@
     <title>KB Media | About & Services</title>
     <meta name="description" content="KB Media is a Vernon, BC photographer covering sports, portraits and events across the Okanagan, with on-site prints at matchdays and tournaments.">
     <meta property="og:title" content="KB Media | About & Services">
-    <meta property="og:image" content="https://kbmediaca.com/images/imagesSports/Sports-36.jpg">
+    <meta property="og:image" content="https://kbmediaca.com/images/brand/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="KB Media logo with the tagline Real moments. Delivered fast.">
     <meta property="og:url" content="https://kbmediaca.com/about.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="image" type="image/webp" imagesrcset="images/thumbs/imagesSports/Sports-36.webp 900w, images/imagesSports/Sports-36.webp 2000w" imagesizes="(max-width: 480px) 100vw, 380px" fetchpriority="high">
     <link rel="canonical" href="https://kbmediaca.com/about.html">
-    <link rel="icon" href="logo.jpeg">
-    <link rel="apple-touch-icon" href="logo.jpeg">
+    <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
+    <link rel="icon" href="images/brand/favicon-32.png" sizes="32x32" type="image/png">
     <style>
         :root {
             --bg-dark: #070707;
@@ -65,7 +72,11 @@
         .about-text p { color: var(--text-muted); margin-bottom: 1rem; }
 
         .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 4.5rem; }
-        .service-card { background: var(--card-dark); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.6rem; }
+        .service-card { background: var(--card-dark); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.6rem; display: flex; flex-direction: column; }
+        .service-card .svc-price { margin-top: auto; }
+        .service-card > p:not(.svc-price) { margin-bottom: 1rem; }
+        .services-intro { text-align: center; color: var(--text-muted); max-width: 60ch; margin: -0.8rem auto 2rem; }
+        #pricing { scroll-margin-top: 90px; }
         .service-card h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
         .service-card p { color: var(--text-muted); font-size: 0.9rem; }
 
@@ -107,13 +118,18 @@
         footer { text-align: center; padding: 2rem 1rem; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.8rem; }
         footer a { color: var(--accent-white); }
     </style>
+    <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/archivo-black-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/brand.css">
+    <script>(function(){var r=document.documentElement;try{if(sessionStorage.getItem('kbNav')){r.classList.add('kb-shut');sessionStorage.removeItem('kbNav')}}catch(e){}})();</script>
 </head>
 <body>
+    <div class="kb-curtain top"></div><div class="kb-curtain bot"></div>
+
 
     <header>
-        <a href="index.html" class="brand-wrapper">
-            <img src="logo.jpeg" alt="KB Media Logo" class="brand-logo-img">
-            <div class="logo-text-fused"><span class="fused-mark">KB</span> MEDIA</div>
+        <a href="index.html" class="brand-wrapper" aria-label="KB Media home">
+            <svg class="kb-logo" viewBox="0 0 581 200" role="img" aria-label="KB Media"><title>KB Media</title><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square"><path class="c c0" d="M18,56V18H56"/><path class="c c1" d="M144,18H182V56"/><path class="c c2" d="M182,144V182H144"/><path class="c c3" d="M56,182H18V144"/></g><path class="kb" fill="currentColor" d="M77.698 73.208H100.714L79.966 96.97999999999999L101.134 131.0H79.21L67.198 109.832L57.117999999999995 118.064V131.0H38.553999999999995V73.208H57.117999999999995V97.904ZM162.958 87.404Q162.958 98.072 153.298 100.844V101.18Q164.30200000000002 103.7 164.30200000000002 115.628Q164.30200000000002 120.164 162.07600000000002 123.65Q159.85000000000002 127.136 155.98600000000002 129.06799999999998Q152.122 131.0 147.502 131.0H108.526V73.208H146.998Q151.366 73.208 155.02 75.014Q158.674 76.82 160.816 80.096Q162.958 83.372 162.958 87.404ZM127.09 95.72H139.858Q141.70600000000002 95.72 142.924 94.418Q144.142 93.116 144.142 91.184V90.344Q144.142 88.496 142.882 87.19399999999999Q141.622 85.892 139.858 85.892H127.09ZM127.09 117.56H141.202Q143.05 117.56 144.268 116.25800000000001Q145.486 114.956 145.486 113.024V112.184Q145.486 110.252 144.268 108.94999999999999Q143.05 107.648 141.202 107.648H127.09Z"/><circle class="rec kb-rec" cx="152" cy="50" r="10" fill="#E5322D"/><path class="media kb-media" fill="currentColor" fill-opacity="0" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" d="M289.86 131.0V110.168Q289.86 106.304 290.154 102.23Q290.448 98.156 290.784 95.384Q291.12 92.612 291.204 91.856H290.868L280.2 131.0H265.668L254.916 91.94H254.58Q254.664 92.696 255.042 95.426Q255.42000000000002 98.156 255.756 102.23Q256.092 106.304 256.092 110.168V131.0H239.04V73.208H265.248L273.984 106.556H274.32L282.972 73.208H308.256V131.0ZM327.072 73.208H377.052V87.068H345.63599999999997V95.048H372.516V108.32H345.63599999999997V117.14H377.64V131.0H327.072ZM450.63599999999997 102.104Q450.63599999999997 131.0 420.31199999999995 131.0H395.28V73.208H420.31199999999995Q450.63599999999997 73.208 450.63599999999997 102.104ZM413.84399999999994 117.14H419.97599999999994Q431.652 117.14 431.652 104.624V99.584Q431.652 87.068 419.97599999999994 87.068H413.84399999999994ZM469.032 131.0V73.208H487.596V131.0ZM547.152 131.0 544.716 122.852H524.472L522.036 131.0H503.05199999999996L524.136 73.208H545.7239999999999L566.808 131.0ZM528.336 109.916H540.852L534.804 89.336H534.468Z"/></svg>
         </a>
         <nav>
             <a href="index.html" class="nav-link nav-home">HOME</a>
@@ -125,41 +141,66 @@
 
     <main>
         <section class="about-split">
-            <div class="about-img"><img src="images/imagesSports/Sports-36.jpg" alt="Players shaking hands after a match"></div>
+            <div class="about-img"><picture><source type="image/webp" srcset="images/thumbs/imagesSports/Sports-36.webp 900w, images/imagesSports/Sports-36.webp 2000w" sizes="(max-width: 480px) 100vw, 380px"><img src="images/imagesSports/Sports-36.jpg" srcset="images/thumbs/imagesSports/Sports-36.jpg 900w, images/imagesSports/Sports-36.jpg 2000w" sizes="(max-width: 480px) 100vw, 380px" alt="Players shaking hands after a match" fetchpriority="high" decoding="async"></picture></div>
             <div class="about-text">
                 <p class="eyebrow">About KB Media</p>
                 <h1>A photographer who plays the game too</h1>
-                <p>KB Media is based in Vernon, BC and shoots sports, portraits and events across the Okanagan. I play in the Vernon and Kelowna men's soccer leagues, so I know where the moments happen and how fast they go.</p>
-                <p>From matchday action and team photos to portraits and community events, the goal is the same: real moments, edited cleanly and delivered fast. At tournaments and matchdays I can also print your favourite shots on the spot, so players and families take them home the same day.</p>
+                <p>I'm based in Vernon, BC and shoot sports, portraits, real estate, cars, church events and weddings across the Okanagan. I play in the Vernon and Kelowna men's soccer leagues, so I know where the moments happen and how fast they go.</p>
+                <p>From matchday action and team photos to portraits and community events, my goal is the same: real moments, edited cleanly and delivered fast. At tournaments and matchdays I can also print your favourite shots on the spot, so players and families take them home the same day.</p>
             </div>
         </section>
 
         <section id="services">
-            <h2>Services</h2>
+            <h2 id="pricing">Services & Pricing</h2>
+            <p class="services-intro">I quote every shoot to fit the game, the venue and how much you need covered. Pick a service and I'll send you a price within 24 hours.</p>
+            <!-- TODO pricing: when prices are set, replace "Quoted per shoot" in each card with e.g. "From $150".
+                 For the print booth, list sizes in the commented <ul> inside that card. Only use real prices. -->
             <div class="services">
                 <div class="service-card">
-                    <h3>Matchday Coverage</h3>
+                    <h3>Sports Matchday Coverage</h3>
                     <p>Full-game action for soccer, baseball and softball. Individual players or the whole team, edited and delivered online.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Matchday%20Coverage">Get a quote</a></p>
                 </div>
                 <div class="service-card">
                     <h3>Team & Club Picture Day</h3>
                     <p>Team photos and individual player portraits for leagues, clubs and school teams, organised so the day runs quickly.</p>
-                </div>
-                <div class="service-card">
-                    <h3>On-Site Print Booth</h3>
-                    <p>Prints made at the field or venue during tournaments and events, ready to take home before the final whistle.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Team%20Picture%20Day">Get a quote</a></p>
                 </div>
                 <div class="service-card">
                     <h3>Portraits</h3>
                     <p>Athlete, lifestyle and seasonal portraits around the Okanagan, from lakeside spots to the orchard.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Events</h3>
-                    <p>Church services, community nights and celebrations, captured quietly and naturally.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Portraits%20%2F%20Headshots">Get a quote</a></p>
                 </div>
                 <div class="service-card">
                     <h3>Real Estate</h3>
                     <p>Bright, wide interior and exterior photos for listings and rentals.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Real%20Estate">Get a quote</a></p>
+                </div>
+                <div class="service-card">
+                    <h3>Cars</h3>
+                    <p>Owner shoots, builds and dealership listings, with the car as the hero of every frame.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Cars">Get a quote</a></p>
+                </div>
+                <div class="service-card">
+                    <h3>Church & Events</h3>
+                    <p>Church services, community nights and celebrations, captured quietly and naturally.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Event%20%2F%20Church%20Coverage">Get a quote</a></p>
+                </div>
+                <div class="service-card">
+                    <h3>Weddings</h3>
+                    <p>Your ceremony, portraits and reception, covered with the same eye for real moments I bring to the field.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Weddings">Get a quote</a></p>
+                </div>
+                <div class="service-card">
+                    <h3>Video</h3>
+                    <p>Short highlight clips and reels from games, events and listings, edited for social.</p>
+                    <p class="svc-price"><span class="from">Quoted per shoot</span><a href="/bookings?service=Video">Get a quote</a></p>
+                </div>
+                <div class="service-card">
+                    <h3>On-Site Print Booth</h3>
+                    <p>Prints made at the field or venue during tournaments and events, ready to take home before the final whistle. Print sizes and booth packages are quoted per event.</p>
+                    <!-- <ul class="svc-sizes"><li>4×6 · $X</li><li>5×7 · $X</li></ul> -->
+                    <p class="svc-price"><span class="from">Quoted per event</span><a href="/bookings?service=Matchday%20%2B%20Print%20Booth">Get a quote</a></p>
                 </div>
             </div>
         </section>
@@ -168,7 +209,7 @@
             <h2>How It Works</h2>
             <div class="steps">
                 <div class="step"><h3>Send a request</h3><p>Fill in the booking form with your date, location and what you need.</p></div>
-                <div class="step"><h3>Confirm the plan</h3><p>KB Media replies within 24 hours to confirm availability and the details.</p></div>
+                <div class="step"><h3>Confirm the plan</h3><p>I reply within 24 hours to confirm availability, the details and your quote.</p></div>
                 <div class="step"><h3>Shoot day</h3><p>Show up and play. Prints are available on-site if you've booked the print booth.</p></div>
                 <div class="step"><h3>Get your photos</h3><p>Edited, high-resolution photos delivered online.</p></div>
             </div>
@@ -188,12 +229,28 @@
         <section class="contact-card" id="contact">
             <h2>Contact</h2>
             <p>Email <a class="link" href="mailto:kbmedia.ca@gmail.com">kbmedia.ca@gmail.com</a> or message <a class="link" href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener">@kbmedia.ca</a> on Instagram.<br>Based in Vernon, BC. Shooting across Kelowna and the Okanagan Valley.</p>
-            <a href="/bookings" class="btn-pill">Book a Session</a>
+            <a href="/bookings" class="btn-pill solid">Book a Session</a>
         </section>
     </main>
 
     <footer>
-        &copy; 2026 KB Media. Photo • Video • Content. | Based in Vernon, BC • <a href="https://www.instagram.com/kbmedia.ca/" target="_blank">Instagram</a>
+        <div class="kb-foot">
+            <img src="images/brand/kb-media-stacked-solid-on-dark.svg" alt="KB Media" width="120" height="64">
+            <div class="kb-tag">Real moments. Delivered fast.</div>
+            <div class="kb-sub">Photo · Video · Content · Vernon, BC</div>
+        </div>
+        <nav class="kb-foot-links" aria-label="Footer">
+            <a href="about.html#pricing">Pricing</a>
+            <a href="/bookings">Book</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="mailto:kbmedia.ca@gmail.com">kbmedia.ca@gmail.com</a>
+            <a href="https://www.instagram.com/kbmedia.ca/" target="_blank" rel="noopener">Instagram</a>
+            <!-- TODO Google Business Profile: put the profile URL in href, then remove hidden. -->
+            <a href="#" class="kb-gbp-link" target="_blank" rel="noopener" hidden>Google reviews</a>
+        </nav>
+        <p class="kb-foot-copy">&copy; 2026 KB Media · Vernon, BC</p>
     </footer>
+    <script src="js/brand.js" defer></script>
 </body>
 </html>
